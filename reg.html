@@ -1,0 +1,47 @@
+<html>
+    <script type="text/javascript">  
+        function msg(){  
+            var uname=document.getElementById("username");
+            var pw=document.getElementById("password");
+
+            if(uname==null || uname=="")
+        	{
+                alert("first name can't be blank");    
+				return;  
+	        }
+            if(pw.length<8)
+        	{
+        	    alert("password must be at least 8 characters long.");
+				return;
+        	}
+            alert("Logged in successfully...........");
+        }
+    </script>
+    <body>
+        <h1 align="center">Login Form</h1>
+        <form action="logconnect.php" method="post">
+            <table align="center" cellspacing="15" cellpadding="5" style="background-color:lavender">
+                <tr>
+                  <td><label for="username">username:</label></td>
+                  <td><input type="text" id="username" name="username" required></td>
+                </tr>
+                <tr>
+                  <td><label for="pword">password:</label></td>
+                  <td><input type="password" id="pword" name="pword" required></td>
+                </tr>   
+                <tr>
+                    <td></td>
+                    <td align="right"><a href="C:\Users\thans\OneDrive\Desktop\html\forPass.html">forgot password?</a></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center"><input type="submit" value="Login" onclick="msg()"></td>
+                </tr>
+                <tr>
+                    <td>Do you have an account?</td>
+                    <td><a href="C:\Users\thans\OneDrive\Desktop\html\regForm.html">registration</a></td>
+                </tr>
+            </table>
+        </form>
+        
+    </body>
+</html>
